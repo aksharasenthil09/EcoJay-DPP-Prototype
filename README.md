@@ -115,9 +115,9 @@ With further development and access to production data, the prototype could be e
 
 ## Internship Documentation
 
-The project was undertaken as part of an internship with EcoJay Sustainable Fashion.
+This project is being developed as part of my internship with EcoJay Sustainable Fashion.
 
-[View Internship Letter](docs/EcoJay_Internship_Letter.pdf)
+[View EcoJay Internship Letter](EcoJay%20Letter%20Akshara.pdf)
 
 ## Acknowledgements
 
