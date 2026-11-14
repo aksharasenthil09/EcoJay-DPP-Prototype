@@ -113,6 +113,12 @@ With further development and access to production data, the prototype could be e
 
 **Current Stage:** Data-entry forms developed; awaiting manufacturing data for integration.
 
+## Internship Documentation
+
+The project was undertaken as part of an internship with EcoJay Sustainable Fashion.
+
+[View Internship Letter](docs/EcoJay_Internship_Letter.pdf)
+
 ## Acknowledgements
 
 I would like to thank EcoJay Sustainable Fashion and the professionals involved in the internship for providing industry exposure and insights into garment manufacturing processes.
